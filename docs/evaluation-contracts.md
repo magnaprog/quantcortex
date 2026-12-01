@@ -139,7 +139,7 @@ term is relative to full-sample mean realized exposure. Components are
 reference-dependent, noncausal, and not separately tradable. The active risky
 term includes group selection, weighting, and event-engine drift, not pure
 security selection. Definitions and results remain in
-the [workshop paper](https://openreview.net/forum?id=Yjm9wkbzMb).
+the [workshop paper](https://arxiv.org/abs/2611.39297).
 
 Preserve the version-1 schema key `economic_counterfactual` unless performing
 a versioned migration. Describe the actual comparison and its assumptions in

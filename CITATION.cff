@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this software in your research."
+type: software
+title: "QuantCortex"
+authors:
+  - family-names: Lee
+    given-names: Kevin
+repository-code: "https://github.com/magnaprog/quantcortex"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Chan
+      given-names: Jimmy
+    - family-names: Lee
+      given-names: Kevin
+  title: "QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks"
+  collection-title: "Conference on Neural Information Processing Systems (NeurIPS) Workshop: TAE (Trust-AI-Eval): Can We Trust AI Evaluation?"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.39297"

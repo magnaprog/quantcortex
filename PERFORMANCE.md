@@ -60,7 +60,7 @@ strategies. Exact source and artifact hashes are in
 `docs/img/performance_manifest.json`.
 
 Further attribution and evaluation comparisons are described in the
-[workshop paper](https://openreview.net/forum?id=Yjm9wkbzMb).
+[workshop paper](https://arxiv.org/abs/2611.39297).
 
 ## Generate a report
 

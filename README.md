@@ -11,7 +11,8 @@ and broker adapters through a common set of portfolio weights. The same decision
 can be evaluated under different execution, cash, and trading-cost assumptions.
 This makes it possible to examine how the evaluator affects a strategy comparison.
 
-[Workshop paper](https://openreview.net/forum?id=Yjm9wkbzMb) |
+[arXiv paper](https://arxiv.org/abs/2611.39297) |
+[OpenReview](https://openreview.net/forum?id=Yjm9wkbzMb) |
 [Contributor guide](docs/onboarding.md)
 
 ## Quick start
@@ -80,7 +81,7 @@ unexecuted notebooks.
 
 ## Research
 
-Our [NeurIPS 2026 TAE workshop paper](https://openreview.net/forum?id=Yjm9wkbzMb)
+Our [NeurIPS 2026 TAE workshop paper](https://arxiv.org/abs/2611.39297)
 examines how execution timing, cash returns, costs, and engine accounting affect
 financial ML evaluation. The public library includes the accounting contracts,
 strategy components, and synthetic tests used to check those conventions.
@@ -133,16 +134,19 @@ If you use QuantCortex in your research, please cite:
 
 Jimmy Chan and Kevin Lee. **QuantCortex: Auditing Financial ML Backtests with Evaluation
 Contracts and Executable Checks.** NeurIPS 2026 TAE workshop.
-[OpenReview](https://openreview.net/forum?id=Yjm9wkbzMb).
+[arXiv:2611.39297](https://arxiv.org/abs/2611.39297) | [OpenReview](https://openreview.net/forum?id=Yjm9wkbzMb).
 
 ```bibtex
 @inproceedings{chan2026quantcortex,
-  title     = {{QuantCortex}: Auditing Financial {ML} Backtests with Evaluation Contracts and Executable Checks},
-  author    = {Chan, Jimmy and Lee, Kevin},
-  booktitle = {Conference on Neural Information Processing Systems ({NeurIPS})
-               Workshop: TAE (Trust-AI-Eval): Can We Trust AI Evaluation?},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=Yjm9wkbzMb}
+  title         = {{QuantCortex}: Auditing Financial {ML} Backtests with Evaluation Contracts and Executable Checks},
+  author        = {Chan, Jimmy and Lee, Kevin},
+  booktitle     = {Conference on Neural Information Processing Systems ({NeurIPS})
+                   Workshop: TAE (Trust-AI-Eval): Can We Trust AI Evaluation?},
+  year          = {2026},
+  eprint        = {2611.39297},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.39297}
 }
 ```
 
