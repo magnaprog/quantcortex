@@ -1,0 +1,20 @@
+name: Reassemble poster transfer
+on:
+  push:
+    branches: [transfer/quantcortex-poster-20261209]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          cat .poster-transfer/part-* > docs/quantcortex-poster.pdf
+          test "$(git hash-object docs/quantcortex-poster.pdf)" = "5e9931747d0d96d3115ff78c911512174b7ed85a"
+          test "$(git hash-object docs/img/quantcortex-poster.png)" = "8be19de70738eb4585e8a77a7c7e5e8b10ada616"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/quantcortex-poster.pdf docs/img/quantcortex-poster.png
+          git commit -m "Reassemble byte-identical reviewed poster PDF"
+          git push origin HEAD:transfer/quantcortex-poster-20261209
